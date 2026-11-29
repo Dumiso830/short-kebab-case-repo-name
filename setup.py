@@ -1,0 +1,2 @@
+from setuptools import setup, find_packages
+setup( name='conventional-commits-linter', version='1.0', packages=find_packages(), install_requires=['conventional- Commits'], author='Your Name', author_email='your@email.com', description='lints commit messages')
