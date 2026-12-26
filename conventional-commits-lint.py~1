@@ -1,3 +1,0 @@
-  def lint(message):
-      # linting logic here
-      pass

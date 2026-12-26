@@ -1,6 +1,16 @@
-A tool to lint commit messages against Conventional Commits and auto-fix them.
+# Conventional Commits linter
 
+Checks a commit message against Conventional Commits and can fix common slips. No dependencies.
 
-# Install
+```sh
+pip install .
+commitlint-py "feat(parser): read arrays"
+commitlint-py --fix "Fix:  align button."
+```
 
-pip install -r requirements.txt
+## Test
+
+```sh
+pip install pytest
+pytest -q
+```

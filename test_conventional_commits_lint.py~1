@@ -1,3 +1,0 @@
-  def test_lint():
-    run()
-    assert result == 0
